@@ -51,3 +51,7 @@ Don't waste time typing. Every command comes with dedicated `Copy` and `Download
 
 ## 📄 License
 Distributed under the MIT License. See `LICENSE` for more information.
+
+## תנאי שימוש ופרטיות | Terms and Privacy
+
+[תנאי שימוש | Terms of Use](TERMS.md) · [מדיניות פרטיות | Privacy Policy](PRIVACY.md) · [רישיון | License](LICENSE)
